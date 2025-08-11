@@ -1,6 +1,4 @@
-# Exercicios-JAVA-GUI
-
-Descrição do Código – Calculadora em Java Swing
+# Exercicio Java GUI | Calculadora em Java Swing
 
 
 O código apresentado implementa uma calculadora simples desenvolvida em Java, utilizando a biblioteca Swing para criação da interface gráfica. O objetivo do projeto é praticar conceitos de Java Swing (GUI), manipulação de eventos e tratamento básico de entrada de dados.
